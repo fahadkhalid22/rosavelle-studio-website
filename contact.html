@@ -297,7 +297,11 @@
           </p>
           <span class="demo-badge">Connected to Planned Supabase Adapter (Preview Mode)</span>
 
-          <form id="contactInquiryForm" novalidate style="margin-top:18px;">
+          <form id="contactInquiryForm" name="contact-inquiry" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" novalidate style="margin-top:18px;">
+            <input type="hidden" name="form-name" value="contact-inquiry" />
+            <div hidden style="display:none;" aria-hidden="true">
+              <label>Do not fill this out: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+            </div>
             <div class="form-grid">
               <div class="form-group">
                 <label for="contactFullName">Full Name *</label>
@@ -539,7 +543,11 @@
         Select your preferred specialist and treatment below. <span class="demo-badge">Client-Side Demo Form</span>
       </p>
 
-      <form id="appointmentForm" novalidate>
+      <form id="appointmentForm" name="appointment-booking" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+        <input type="hidden" name="form-name" value="appointment-booking" />
+        <div hidden style="display:none;" aria-hidden="true">
+          <label>Do not fill this out: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+        </div>
         <div class="form-grid">
           <div class="form-group">
             <label for="bookingName">Full Name *</label>

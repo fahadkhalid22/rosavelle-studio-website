@@ -140,36 +140,30 @@ document.addEventListener('DOMContentLoaded', () => {
 
       if (submitBtn) {
         submitBtn.disabled = true;
-        submitBtn.textContent = 'Validating Inquiry...';
+        submitBtn.textContent = 'Sending Inquiry...';
       }
 
       try {
-        const adapter = cfg.backend && typeof cfg.backend.submitInquiry === 'function'
-          ? cfg.backend
-          : null;
-        const result = adapter
-          ? await adapter.submitInquiry(payload)
-          : { persisted: false, referenceId: 'RSV-PREVIEW' };
+        // Submit to Netlify Forms (URL-encoded POST including form-name & honeypot)
+        const response = await fetch('/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: new URLSearchParams(new FormData(contactForm)).toString()
+        });
+        if (!response.ok) throw new Error('Submission failed with status ' + response.status);
 
         if (statusBanner) {
           statusBanner.classList.add('is-visible', 'is-success');
-          if (result.persisted) {
-            statusBanner.innerHTML = `
-              <strong>Inquiry Received (${result.referenceId}):</strong> Thank you, <strong>${payload.fullName}</strong>. Our studio concierge will respond shortly.
-            `;
-          } else {
-            statusBanner.innerHTML = `
-              <strong>Inquiry Validated (${result.referenceId}):</strong> Thank you, <strong>${payload.fullName}</strong>.
-              Your message regarding <em>${payload.subject}</em> passed validation and is structured for our planned <strong>Supabase backend</strong>.
-              <br /><span style="font-size:0.82rem; color:var(--text-muted);">Note: Live database storage is currently inactive in this preview build and is not saved to a server yet.</span>
-            `;
-          }
+          statusBanner.innerHTML = `
+            <strong>Inquiry Received:</strong> Thank you, <strong>${payload.fullName}</strong>.
+            Your message regarding <em>${payload.subject}</em> has been sent. Our studio concierge will respond shortly.
+          `;
         }
         contactForm.reset();
       } catch (err) {
         if (statusBanner) {
           statusBanner.classList.add('is-visible', 'is-error');
-          statusBanner.innerHTML = '<strong>Submission Notice:</strong> Unable to reach the backend service right now. Please try again once backend configuration is active.';
+          statusBanner.innerHTML = '<strong>Submission Notice:</strong> We could not send your inquiry right now. Please try again in a moment or reach us via WhatsApp.';
         }
       } finally {
         if (submitBtn) {

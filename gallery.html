@@ -758,7 +758,11 @@
         Select your preferred specialist and treatment below. <span class="demo-badge">Client-Side Demo Form</span>
       </p>
 
-      <form id="appointmentForm" novalidate>
+      <form id="appointmentForm" name="appointment-booking" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+        <input type="hidden" name="form-name" value="appointment-booking" />
+        <div hidden style="display:none;" aria-hidden="true">
+          <label>Do not fill this out: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+        </div>
         <div class="form-grid">
           <div class="form-group">
             <label for="bookingName">Full Name *</label>
