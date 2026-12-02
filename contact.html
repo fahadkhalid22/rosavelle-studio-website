@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Appointments | ROSAVELLE STUDIO — Where Beauty Meets Elegance</title>
+  <meta name="description" content="Connect with ROSAVELLE STUDIO for personalized beauty consultations, bridal suite inquiries, salon hours, and appointment bookings." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ======================================================================
+       SHARED HEADER & NAVIGATION
+       ====================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Rosavelle Studio Home">
+        <img src="assets/icons/rose-emblem.svg" alt="Rosavelle Studio Rose Emblem" class="brand-logo__icon" />
+        <span class="brand-logo__text">
+          <span class="brand-logo__name">ROSAVELLE</span>
+          <span class="brand-logo__sub">STUDIO</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="main-nav__list">
+          <li class="main-nav__item">
+            <a href="index.html" class="main-nav__link" data-nav-link>Home</a>
+          </li>
+          <li class="main-nav__item">
+            <a href="about.html" class="main-nav__link" data-nav-link>About</a>
+          </li>
+          <li class="main-nav__item main-nav__item--has-dropdown">
+            <a href="services.html" class="main-nav__link" data-nav-link>
+              Services
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </a>
+            <div class="nav-dropdown" role="menu">
+              <a href="services.html#hair" role="menuitem">Hair Services <span>&rarr;</span></a>
+              <a href="services.html#makeup" role="menuitem">Makeup Services <span>&rarr;</span></a>
+              <a href="services.html#skincare" role="menuitem">Skincare <span>&rarr;</span></a>
+              <a href="services.html#nails" role="menuitem">Nails <span>&rarr;</span></a>
+              <a href="services.html#beauty-care" role="menuitem">Beauty Care <span>&rarr;</span></a>
+              <a href="services.html#bridal" role="menuitem">Bridal Services <span>&rarr;</span></a>
+            </div>
+          </li>
+          <li class="main-nav__item">
+            <a href="experts.html" class="main-nav__link" data-nav-link>Our Experts</a>
+          </li>
+          <li class="main-nav__item">
+            <a href="gallery.html" class="main-nav__link" data-nav-link>Gallery</a>
+          </li>
+          <li class="main-nav__item">
+            <a href="contact.html" class="main-nav__link" data-nav-link>Contact</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn--primary btn--sm btn--header-cta" data-open-booking>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+          Book Appointment
+        </button>
+
+        <button type="button" class="mobile-toggle" id="mobileMenuToggle" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" id="mobileDrawerBackdrop"></div>
+    <div class="mobile-drawer__panel">
+      <div>
+        <div class="mobile-drawer__top">
+          <a href="index.html" class="brand-logo">
+            <img src="assets/icons/rose-emblem.svg" alt="" class="brand-logo__icon" />
+            <span class="brand-logo__text">
+              <span class="brand-logo__name">ROSAVELLE</span>
+              <span class="brand-logo__sub">STUDIO</span>
+            </span>
+          </a>
+          <button type="button" class="mobile-drawer__close" id="mobileDrawerClose" aria-label="Close Menu">&times;</button>
+        </div>
+
+        <nav class="mobile-drawer__nav" aria-label="Mobile Navigation">
+          <a href="index.html" class="mobile-drawer__link" data-nav-link>Home</a>
+          <a href="about.html" class="mobile-drawer__link" data-nav-link>About Us</a>
+          <a href="services.html" class="mobile-drawer__link" data-nav-link>Services</a>
+          <a href="experts.html" class="mobile-drawer__link" data-nav-link>Our Experts</a>
+          <a href="gallery.html" class="mobile-drawer__link" data-nav-link>Gallery</a>
+          <a href="contact.html" class="mobile-drawer__link" data-nav-link>Contact Us</a>
+        </nav>
+      </div>
+
+      <button type="button" class="btn btn--primary" style="width:100%;" data-open-booking>
+        Book Appointment
+      </button>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ====================================================================
+         1. CONTACT HERO & 2. WELCOME / CONTACT INTRODUCTION
+         ==================================================================== -->
+    <section class="contact-hero">
+      <div class="container contact-hero__grid">
+        <div>
+          <span class="eyebrow eyebrow--left">Concierge &amp; Inquiries</span>
+          <h1 class="contact-hero__title">
+            Begin Your <em>Bespoke Ritual.</em>
+          </h1>
+          <p style="font-size:1.05rem; color:var(--text-muted); max-width:560px; margin-bottom:26px;">
+            Whether you are planning a multi-event bridal suite, seeking advice on a botanical facial program, or scheduling a fresh balayage gloss, our studio concierge is delighted to guide your visit.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:14px; align-items:center;">
+            <a href="#inquiry-section" class="btn btn--primary">Send an Inquiry</a>
+            <button type="button" class="btn btn--outline" data-open-booking>Reserve Appointment</button>
+          </div>
+        </div>
+
+        <aside class="contact-hero__note">
+          <span class="demo-badge" style="margin-bottom:12px;">Configuration Preview Notice</span>
+          <h2 style="font-family:var(--font-heading); font-size:1.75rem; font-weight:500; margin-bottom:10px;">
+            Welcome to Our Studio Desk
+          </h2>
+          <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:14px;">
+            Every visit at ROSAVELLE STUDIO begins with an unhurried consultation to understand your skin sensitivity, hair history, and occasion timeline.
+          </p>
+          <p style="font-size:0.82rem; color:var(--text-subtle);">
+            * Phone numbers, WhatsApp handles, email addresses, and street coordinates shown on this page are clearly marked <strong>demo configuration placeholders</strong> and will be replaced with verified studio channels at launch.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. CONTACT INFORMATION CARDS:
+         4. PHONE CONTACT | 5. WHATSAPP CONTACT | 6. EMAIL CONTACT | 7. BUSINESS HOURS
+         ==================================================================== -->
+    <section class="section section--ivory" id="contact-channels">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Direct Channels</span>
+          <h2 class="section-title">Connect With <em>Our Studio</em></h2>
+          <p class="section-subtitle">
+            Reach our reception desk using your preferred communication channel below. <span class="demo-badge">Demo Placeholders</span>
+          </p>
+        </div>
+
+        <div class="contact-cards-grid">
+          <!-- 4. Phone Contact -->
+          <article class="contact-channel-card reveal" id="phone-contact">
+            <div>
+              <div class="contact-channel-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <span class="contact-channel-card__label">01 · Phone Desk</span>
+              <h3 class="contact-channel-card__title">Studio Reception</h3>
+              <p class="contact-channel-card__value">+92 (000) 000-0000</p>
+              <p class="contact-channel-card__desc">
+                Demo placeholder number. Official landline &amp; reception desk line will be published upon launch.
+              </p>
+            </div>
+            <a href="#inquiry-section" class="btn btn--outline btn--sm" style="width:100%;">Request Callback</a>
+          </article>
+
+          <!-- 5. WhatsApp Contact -->
+          <article class="contact-channel-card reveal" id="whatsapp-contact">
+            <div>
+              <div class="contact-channel-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+              </div>
+              <span class="contact-channel-card__label">02 · WhatsApp Concierge</span>
+              <h3 class="contact-channel-card__title">Instant Messaging</h3>
+              <p class="contact-channel-card__value">+92 300-0000000 (Demo)</p>
+              <p class="contact-channel-card__desc">
+                Pre-configured WhatsApp link using studio configuration details for lookbook sharing and scheduling.
+              </p>
+            </div>
+            <a href="https://wa.me/923000000000" data-whatsapp-link class="btn btn--primary btn--sm" style="width:100%;">
+              Message on WhatsApp
+            </a>
+          </article>
+
+          <!-- 6. Email Contact -->
+          <article class="contact-channel-card reveal" id="email-contact">
+            <div>
+              <div class="contact-channel-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <span class="contact-channel-card__label">03 · Email Desk</span>
+              <h3 class="contact-channel-card__title">Bridal &amp; Press</h3>
+              <p class="contact-channel-card__value">concierge@rosavelle-demo.example</p>
+              <p class="contact-channel-card__desc">
+                Demo email placeholder for bridal suite proposals, private group bookings, and editorial inquiries.
+              </p>
+            </div>
+            <a href="mailto:concierge@rosavelle-demo.example?subject=Studio%20Inquiry%20%E2%80%94%20ROSAVELLE%20STUDIO" class="btn btn--outline btn--sm" style="width:100%;">
+              Compose Email
+            </a>
+          </article>
+
+          <!-- 7. Business Hours -->
+          <article class="contact-channel-card reveal" id="business-hours">
+            <div>
+              <div class="contact-channel-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <span class="contact-channel-card__label">04 · Studio Hours</span>
+              <h3 class="contact-channel-card__title">Opening Schedule</h3>
+              <ul class="hours-list">
+                <li><span>Tue – Sat</span><strong>11:00 AM – 8:00 PM</strong></li>
+                <li><span>Sunday</span><strong>12:00 PM – 7:00 PM</strong></li>
+                <li><span>Monday</span><strong>Private Bridal Only</strong></li>
+              </ul>
+            </div>
+            <span class="demo-badge" style="justify-content:center;">Illustrative Schedule</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         8. SALON LOCATION & MAP AREA + 9. CONTACT INQUIRY FORM
+         ==================================================================== -->
+    <section class="section section--blush" id="inquiry-section">
+      <div class="container contact-main-grid">
+        <!-- 8. Salon Location and Map Area -->
+        <aside class="location-card reveal" id="salon-location">
+          <div class="location-map-canvas" role="img" aria-label="Illustrative architectural studio location map placeholder for ROSAVELLE STUDIO">
+            <svg viewBox="0 0 640 420" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+              <rect width="640" height="420" fill="#F7E9E6" />
+              <!-- Subtle architectural avenue grid -->
+              <path d="M0 110 L640 165 M0 270 L640 235 M180 0 L145 420 M450 0 L490 420" stroke="#FFFDF9" stroke-width="14" opacity="0.85" />
+              <path d="M0 110 L640 165 M0 270 L640 235 M180 0 L145 420 M450 0 L490 420" stroke="#D8AAA5" stroke-width="1" stroke-dasharray="6 6" />
+              <circle cx="320" cy="205" r="96" fill="#FFFDF9" fill-opacity="0.55" stroke="#B98765" stroke-width="1.2" stroke-dasharray="4 5" />
+              <circle cx="320" cy="205" r="46" fill="#9E6663" fill-opacity="0.16" />
+              <!-- Studio Pin -->
+              <circle cx="320" cy="205" r="14" fill="#9E6663" />
+              <circle cx="320" cy="205" r="5" fill="#FFFDF9" />
+              <rect x="195" y="232" width="250" height="58" rx="14" fill="#FFFDF9" stroke="#D8AAA5" />
+              <text x="320" y="257" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="600" fill="#493536">ROSAVELLE STUDIO</text>
+              <text x="320" y="276" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#6E5657">Location Map Placeholder · Flagship Launch</text>
+            </svg>
+          </div>
+
+          <div class="location-card__body">
+            <span class="eyebrow eyebrow--left" style="margin-bottom:8px;">Studio Sanctuary</span>
+            <h2 style="font-family:var(--font-heading); font-size:1.85rem; font-weight:500; margin-bottom:10px;">
+              Flagship Location &amp; Arrival
+            </h2>
+            <p style="font-size:0.92rem; color:var(--text-muted); margin-bottom:16px;">
+              <strong>Address Status:</strong> Official street address, valet parking details, and interactive Google Maps pin will be published upon final flagship fit-out completion.
+            </p>
+            <div style="background-color:var(--soft-rose); border-radius:14px; padding:16px 18px; border:1px solid var(--border-hairline); font-size:0.85rem; color:var(--deep-rose-brown);">
+              <strong>Private Bridal Arrival:</strong> Dedicated ground-level suite entry and reserved guest parking will be provided for all Bridal Suite appointments.
+            </div>
+          </div>
+        </aside>
+
+        <!-- 9. Contact Inquiry Form -->
+        <div class="inquiry-card reveal">
+          <span class="eyebrow eyebrow--left" style="margin-bottom:8px;">Write To Us</span>
+          <h2 class="section-title" style="font-size:2.2rem; margin-bottom:8px;">
+            Studio <em>Inquiry Form</em>
+          </h2>
+          <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:6px;">
+            Complete the form below for custom bridal quotes, skincare consultations, or general studio questions.
+          </p>
+          <span class="demo-badge">Connected to Planned Supabase Adapter (Preview Mode)</span>
+
+          <form id="contactInquiryForm" novalidate style="margin-top:18px;">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="contactFullName">Full Name *</label>
+                <input
+                  type="text"
+                  id="contactFullName"
+                  name="fullName"
+                  class="form-control"
+                  placeholder="e.g. Zara Ahmed"
+                  autocomplete="name"
+                  required
+                />
+                <span class="form-error" id="errContactName" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail">Email Address *</label>
+                <input
+                  type="email"
+                  id="contactEmail"
+                  name="email"
+                  class="form-control"
+                  placeholder="e.g. zara@example.com"
+                  autocomplete="email"
+                  required
+                />
+                <span class="form-error" id="errContactEmail" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactPhone">Phone / WhatsApp *</label>
+                <input
+                  type="tel"
+                  id="contactPhone"
+                  name="phone"
+                  class="form-control"
+                  placeholder="e.g. +92 300 0000000"
+                  autocomplete="tel"
+                  required
+                />
+                <span class="form-error" id="errContactPhone" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactSubject">Subject *</label>
+                <select id="contactSubject" name="subject" class="form-control" required>
+                  <option value="">-- Select Inquiry Topic --</option>
+                  <option value="Bridal Suite Consultation">Bridal Suite Consultation</option>
+                  <option value="Hair Styling & Balayage Inquiry">Hair Styling &amp; Balayage Inquiry</option>
+                  <option value="Dermal Skincare & Facial Program">Dermal Skincare &amp; Facial Program</option>
+                  <option value="Makeup & Event Booking">Makeup &amp; Event Booking</option>
+                  <option value="Nail & Hand Spa Rituals">Nail &amp; Hand Spa Rituals</option>
+                  <option value="General Studio Question">General Studio Question</option>
+                </select>
+                <span class="form-error" id="errContactSubject" role="alert"></span>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label for="contactMessage">Message *</label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  rows="5"
+                  class="form-control"
+                  placeholder="Share your preferred dates, event details, or hair and skin goals..."
+                  required
+                ></textarea>
+                <span class="form-error" id="errContactMessage" role="alert"></span>
+              </div>
+            </div>
+
+            <div style="margin-top:20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px;">
+              <button type="submit" id="contactSubmitBtn" class="btn btn--primary">
+                Send Studio Inquiry
+              </button>
+              <span style="font-size:0.78rem; color:var(--text-subtle);">
+                All fields marked * are required.
+              </span>
+            </div>
+
+            <div class="form-status" id="contactFormStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         10. APPOINTMENT BOOKING CTA
+         ==================================================================== -->
+    <section class="section section--ivory" id="contact-booking-cta">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <span class="eyebrow">Ready To Schedule?</span>
+          <h2 class="cta-panel__title">Book Your <em>Treatment Directly</em></h2>
+          <p class="cta-panel__text">
+            Already know which hair, skincare, nail, or bridal ritual you would like to reserve? Open our interactive appointment scheduler to select your specialist and preferred time slot.
+          </p>
+          <div class="cta-panel__actions">
+            <button type="button" class="btn btn--primary" data-open-booking>
+              Open Appointment Scheduler
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+            <a href="services.html" class="btn btn--outline">
+              Browse Full Service Menu
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         11. FREQUENTLY ASKED QUESTIONS
+         ==================================================================== -->
+    <section class="section section--blush" id="contact-faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Guest Guidance</span>
+          <h2 class="section-title">Frequently Asked <em>Questions</em></h2>
+          <p class="section-subtitle">
+            Helpful details on consultations, bridal trials, rescheduling, and studio etiquette.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item is-open">
+            <button type="button" class="faq-item__trigger" aria-expanded="true">
+              <span>How far in advance should I book a Bridal Suite or event appointment?</span>
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__panel">
+              For multi-day bridal bookings (Mehndi, Baraat, and Walima), we recommend reserving your dates 4 to 8 weeks ahead so we can schedule your pre-bridal skin prep and look consultation. Individual hair, facial, and nail appointments can typically be arranged 3 to 7 days in advance.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-item__trigger" aria-expanded="false">
+              <span>Do you offer a pre-treatment consultation for hair color or sensitive skin?</span>
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__panel">
+              Yes. Every balayage, gloss-toning, and botanical facial appointment begins with a complimentary 15-minute diagnostic consultation and strand/patch check when appropriate to ensure calm, predictable results.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-item__trigger" aria-expanded="false">
+              <span>What is your policy for rescheduling or modifying an appointment?</span>
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__panel">
+              We kindly ask for at least 24 hours notice for standard appointment changes and 72 hours notice for Bridal Suite reservations so we can accommodate fellow guests smoothly.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-item__trigger" aria-expanded="false">
+              <span>Are the contact numbers and form submissions currently live?</span>
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__panel">
+              In this frontend build, phone numbers, WhatsApp handles, and email addresses are demo placeholders, and the inquiry form validates inputs locally through our planned Supabase adapter without writing to a live database yet.
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       12. SHARED FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-brand__logo">
+            <img src="assets/icons/rose-emblem.svg" alt="" width="42" height="42" />
+            <span>
+              <span class="footer-brand__name">ROSAVELLE</span>
+              <span class="footer-brand__sub">STUDIO</span>
+            </span>
+          </a>
+          <p class="footer-brand__tagline">Where Beauty Meets Elegance</p>
+          <p class="footer-brand__desc">
+            An editorial beauty, hair, and skincare sanctuary dedicated to refined artistry, calm rituals, and individualized care.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services &amp; Pricing</a></li>
+            <li><a href="experts.html">Our Experts</a></li>
+            <li><a href="gallery.html">Lookbook Gallery</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Departments</h3>
+          <ul class="footer-links">
+            <li><a href="services.html#hair">Hair Services</a></li>
+            <li><a href="services.html#makeup">Makeup Services</a></li>
+            <li><a href="services.html#skincare">Skincare &amp; Facials</a></li>
+            <li><a href="services.html#nails">Nail &amp; Hand Spa</a></li>
+            <li><a href="services.html#beauty-care">Beauty Care &amp; Brows</a></li>
+            <li><a href="services.html#bridal">Bridal Suites</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Studio Hours &amp; Info</h3>
+          <ul class="footer-info">
+            <li><strong>Hours (Illustrative):</strong><br />Tue – Sun: 11:00 AM – 8:00 PM<br />Monday: By Private Appointment</li>
+            <li><strong>Location &amp; Contact:</strong><br />Official studio address, phone, and WhatsApp details will be published upon studio launch.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ROSAVELLE STUDIO. All rights reserved.</p>
+        <p>Sample PKR pricing, specialist profiles &amp; visuals shown are illustrative demo content.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       SHARED INTERACTIVE APPOINTMENT MODAL
+       ====================================================================== -->
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" aria-hidden="true">
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" aria-label="Close Booking Modal">&times;</button>
+      <span class="eyebrow eyebrow--left" style="margin-bottom:8px;">Appointment Request</span>
+      <h2 class="section-title" id="bookingModalTitle" style="font-size:2rem; margin-bottom:8px;">Reserve Your <em>Session</em></h2>
+      <p style="font-size:0.88rem; color:var(--text-muted);">
+        Select your preferred specialist and treatment below. <span class="demo-badge">Client-Side Demo Form</span>
+      </p>
+
+      <form id="appointmentForm" novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="bookingName">Full Name *</label>
+            <input type="text" id="bookingName" name="fullName" class="form-control" placeholder="e.g. Ayesha Khan" required />
+            <span class="form-error" id="errFullName"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="bookingPhone">Phone / WhatsApp *</label>
+            <input type="tel" id="bookingPhone" name="phone" class="form-control" placeholder="e.g. 0300-0000000" required />
+            <span class="form-error" id="errPhone"></span>
+          </div>
+
+          <div class="form-group form-group--full">
+            <label for="bookingExpert">Preferred Available Specialist</label>
+            <select id="bookingExpert" name="expert" class="form-control">
+              <option value="First Available Specialist">First Available Specialist</option>
+              <option value="Ayesha Tariq — Creative Hair Director">Ayesha Tariq — Creative Hair Director (Hair)</option>
+              <option value="Hira Mahmood — Lead Dermal Esthetician">Hira Mahmood — Lead Dermal Esthetician (Skincare)</option>
+              <option value="Zainab Raza — Senior Bridal & Editorial Artist">Zainab Raza — Senior Bridal &amp; Editorial Artist (Makeup)</option>
+              <option value="Mahnoor Nasir — Senior Nail & Hand Spa Artist">Mahnoor Nasir — Senior Nail &amp; Hand Spa Artist (Nails)</option>
+              <option value="Sana Khalid — Brow & Gentle Beauty Specialist">Sana Khalid — Brow &amp; Gentle Beauty Specialist (Beauty Care)</option>
+            </select>
+          </div>
+
+          <div class="form-group form-group--full">
+            <label for="bookingService">Select Service or Package (Sample PKR) *</label>
+            <select id="bookingService" name="service" class="form-control" required>
+              <option value="">-- Choose a Treatment --</option>
+              <option value="Botanical Rose & Peptide Glow Facial (PKR 6,500)">Botanical Rose &amp; Peptide Glow Facial — PKR 6,500</option>
+              <option value="Signature Precision Haircut & Blowdry (PKR 3,500)">Signature Precision Haircut &amp; Blowdry — PKR 3,500</option>
+              <option value="Dimensional Balayage & Gloss Toning (PKR 14,500)">Dimensional Balayage &amp; Gloss Toning — PKR 14,500</option>
+              <option value="Silk Infusion Keratin & Scalp Ritual (PKR 5,500)">Silk Infusion Keratin &amp; Scalp Ritual — PKR 5,500</option>
+              <option value="Engagement & Nikah Signature Glam (PKR 18,500)">Engagement &amp; Nikah Signature Glam — PKR 18,500</option>
+              <option value="Soft Rose Evening & Party Makeup (PKR 11,000)">Soft Rose Evening &amp; Party Makeup — PKR 11,000</option>
+              <option value="Champagne Rose Spa Manicure (PKR 3,200)">Champagne Rose Spa Manicure — PKR 3,200</option>
+              <option value="Minimalist French & Pearl Nail Art (PKR 4,800)">Minimalist French &amp; Pearl Nail Art — PKR 4,800</option>
+              <option value="Bespoke Brow Mapping, Shaping & Tint (PKR 2,400)">Bespoke Brow Mapping, Shaping &amp; Tint — PKR 2,400</option>
+              <option value="Afternoon Radiance Package (PKR 9,500)">Package: Afternoon Radiance — PKR 9,500</option>
+              <option value="Rosavelle Signature Edit Package (PKR 16,500)">Package: Rosavelle Signature Edit — PKR 16,500</option>
+              <option value="Bridal Elegance Journey (PKR 45,000)">Package: Bridal Elegance Journey — PKR 45,000</option>
+            </select>
+            <span class="form-error" id="errService"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="bookingDate">Preferred Date *</label>
+            <input type="date" id="bookingDate" name="date" class="form-control" required />
+            <span class="form-error" id="errDate"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="bookingTime">Preferred Time *</label>
+            <select id="bookingTime" name="time" class="form-control" required>
+              <option value="">-- Select Time --</option>
+              <option value="11:30 AM">11:30 AM</option>
+              <option value="01:30 PM">01:30 PM</option>
+              <option value="03:30 PM">03:30 PM</option>
+              <option value="05:30 PM">05:30 PM</option>
+              <option value="07:00 PM">07:00 PM</option>
+            </select>
+            <span class="form-error" id="errTime"></span>
+          </div>
+
+          <div class="form-group form-group--full">
+            <label for="bookingNotes">Notes or Promo Code (Optional)</label>
+            <input type="text" id="bookingNotes" name="notes" class="form-control" placeholder="e.g. ROSAVELLE15 or skin sensitivity notes" />
+          </div>
+        </div>
+
+        <div style="margin-top:22px;">
+          <button type="submit" class="btn btn--primary" style="width:100%;">Confirm Appointment Request</button>
+        </div>
+
+        <div class="form-status" id="bookingStatus" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

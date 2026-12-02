@@ -1,0 +1,304 @@
+/* ==========================================================================
+   ROSAVELLE STUDIO — Responsive Breakpoints (Tablet & Mobile)
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pillars-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .main-nav,
+  .header-actions .btn--header-cta {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: inline-flex;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 48px 0 88px;
+  }
+
+  .hero-grid,
+  .intro-grid,
+  .offer-banner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .hero-visual__frame {
+    max-width: 420px;
+  }
+
+  .packages-grid,
+  .experts-grid,
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-preview-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .intro-media__note {
+    right: 12px;
+    bottom: -16px;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --header-height: 76px;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .section {
+    padding: 72px 0;
+  }
+
+  .hero__cta-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-pillars {
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+  }
+
+  .hero-pillar {
+    padding: 4px 8px;
+  }
+
+  .services-grid,
+  .gallery-preview-grid,
+  .pillars-grid,
+  .intro-highlights,
+  .footer-grid,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .offer-banner {
+    padding: 32px 24px;
+  }
+
+  .cta-panel {
+    padding: 48px 24px;
+  }
+
+  .modal__dialog {
+    padding: 26px 20px;
+  }
+}
+
+
+/* About Page Responsive Adjustments */
+@media (max-width: 960px) {
+  .about-hero__grid,
+  .story-layout,
+  .mv-grid,
+  .hygiene-panel,
+  .environment-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .story-sticky {
+    position: static;
+  }
+
+  .philosophy-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-hero__collage,
+  .hygiene-list {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero__side-img {
+    margin-bottom: 0;
+  }
+
+  .mv-card,
+  .hygiene-panel,
+  .story-chapter {
+    padding: 28px 22px;
+  }
+}
+
+
+/* Services Page Responsive Adjustments */
+@media (max-width: 1024px) {
+  .catalog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .services-hero__inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 640px) {
+  .catalog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-hero__stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Our Experts Page Responsive Adjustments */
+@media (max-width: 1120px) {
+  .roster-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 960px) {
+  .experts-hero__layout,
+  .schedule-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 640px) {
+  .artisan-card {
+    grid-template-columns: 1fr;
+  }
+
+  .artisan-card__media {
+    aspect-ratio: 4 / 3.4;
+  }
+}
+
+
+/* Gallery Page Responsive Adjustments */
+@media (max-width: 1024px) {
+  .featured-spread,
+  .editorial-trio,
+  .editorial-duo,
+  .editorial-duo--reverse,
+  .ba-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 960px) {
+  .gallery-hero__grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .gallery-filter-bar {
+    position: static;
+  }
+}
+
+@media (max-width: 640px) {
+  .ba-pair {
+    grid-template-columns: 1fr;
+  }
+
+  .lightbox__footer {
+    padding: 16px 20px;
+  }
+}
+
+
+/* Contact Page Responsive Adjustments */
+@media (max-width: 1120px) {
+  .contact-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .contact-hero__grid,
+  .contact-main-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 640px) {
+  .contact-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .inquiry-card,
+  .location-card__body {
+    padding: 26px 20px;
+  }
+}
+
+
+/* ==========================================================================
+   QA Integration Polish — Touch Targets, Modal Safety & Overflow Protection
+   ========================================================================== */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  .btn--sm,
+  .filter-pill,
+  .about-anchor-pill,
+  .mobile-toggle,
+  .mobile-drawer__close,
+  .modal__close,
+  .lightbox__close,
+  .lightbox__nav {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  .filter-pill,
+  .about-anchor-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 18px;
+  }
+
+  .faq-item__trigger {
+    min-height: 48px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+}

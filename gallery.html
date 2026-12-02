@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lookbook Gallery | ROSAVELLE STUDIO — Where Beauty Meets Elegance</title>
+  <meta name="description" content="Explore the ROSAVELLE STUDIO visual lookbook across hair styling, bridal beauty, makeup artistry, dermal skincare, nail art, and illustrative transformation studies." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ======================================================================
+       SHARED HEADER & NAVIGATION
+       ====================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Rosavelle Studio Home">
+        <img src="assets/icons/rose-emblem.svg" alt="Rosavelle Studio Rose Emblem" class="brand-logo__icon" />
+        <span class="brand-logo__text">
+          <span class="brand-logo__name">ROSAVELLE</span>
+          <span class="brand-logo__sub">STUDIO</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="main-nav__list">
+          <li class="main-nav__item">
+            <a href="index.html" class="main-nav__link" data-nav-link>Home</a>
+          </li>
+          <li class="main-nav__item">
+            <a href="about.html" class="main-nav__link" data-nav-link>About</a>
+          </li>
+          <li class="main-nav__item main-nav__item--has-dropdown">
+            <a href="services.html" class="main-nav__link" data-nav-link>
+              Services
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </a>
+            <div class="nav-dropdown" role="menu">
+              <a href="services.html#hair" role="menuitem">Hair Services <span>&rarr;</span></a>
+              <a href="services.html#makeup" role="menuitem">Makeup Services <span>&rarr;</span></a>
+              <a href="services.html#skincare" role="menuitem">Skincare <span>&rarr;</span></a>
+              <a href="services.html#nails" role="menuitem">Nails <span>&rarr;</span></a>
+              <a href="services.html#beauty-care" role="menuitem">Beauty Care <span>&rarr;</span></a>
+              <a href="services.html#bridal" role="menuitem">Bridal Services <span>&rarr;</span></a>
+            </div>
+          </li>
+          <li class="main-nav__item">
+            <a href="experts.html" class="main-nav__link" data-nav-link>Our Experts</a>
+          </li>
+          <li class="main-nav__item">
+            <a href="gallery.html" class="main-nav__link" data-nav-link>Gallery</a>
+          </li>
+          <li class="main-nav__item">
+            <a href="contact.html" class="main-nav__link" data-nav-link>Contact</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn--primary btn--sm btn--header-cta" data-open-booking>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+          Book Appointment
+        </button>
+
+        <button type="button" class="mobile-toggle" id="mobileMenuToggle" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" id="mobileDrawerBackdrop"></div>
+    <div class="mobile-drawer__panel">
+      <div>
+        <div class="mobile-drawer__top">
+          <a href="index.html" class="brand-logo">
+            <img src="assets/icons/rose-emblem.svg" alt="" class="brand-logo__icon" />
+            <span class="brand-logo__text">
+              <span class="brand-logo__name">ROSAVELLE</span>
+              <span class="brand-logo__sub">STUDIO</span>
+            </span>
+          </a>
+          <button type="button" class="mobile-drawer__close" id="mobileDrawerClose" aria-label="Close Menu">&times;</button>
+        </div>
+
+        <nav class="mobile-drawer__nav" aria-label="Mobile Navigation">
+          <a href="index.html" class="mobile-drawer__link" data-nav-link>Home</a>
+          <a href="about.html" class="mobile-drawer__link" data-nav-link>About Us</a>
+          <a href="services.html" class="mobile-drawer__link" data-nav-link>Services</a>
+          <a href="experts.html" class="mobile-drawer__link" data-nav-link>Our Experts</a>
+          <a href="gallery.html" class="mobile-drawer__link" data-nav-link>Gallery</a>
+          <a href="contact.html" class="mobile-drawer__link" data-nav-link>Contact Us</a>
+        </nav>
+      </div>
+
+      <button type="button" class="btn btn--primary" style="width:100%;" data-open-booking>
+        Book Appointment
+      </button>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ====================================================================
+         1. GALLERY HERO & 2. INTRODUCTION
+         ==================================================================== -->
+    <section class="gallery-hero">
+      <div class="container gallery-hero__grid">
+        <div>
+          <span class="eyebrow eyebrow--left">Editorial Lookbook</span>
+          <h1 class="gallery-hero__title">
+            Studies in Soft Light, <em>Texture &amp; Grace.</em>
+          </h1>
+          <p style="font-size:1.05rem; color:var(--text-muted); max-width:560px; margin-bottom:24px;">
+            Step inside the visual language of ROSAVELLE STUDIO. From sunlit hair dimension and breathable bridal complexions to calm botanical skincare rituals and micro-French nail artistry, every frame celebrates unhurried feminine refinement.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center;">
+            <a href="#featured-photography" class="btn btn--primary">Explore Lookbook</a>
+            <span class="demo-badge">Illustrative Studio Lookbook</span>
+          </div>
+        </div>
+
+        <aside class="gallery-hero__intro-card">
+          <span class="eyebrow eyebrow--left" style="margin-bottom:8px;">Curated Viewing</span>
+          <h2 style="font-family:var(--font-heading); font-size:1.75rem; font-weight:500; margin-bottom:10px;">
+            Interactive Full-Screen Inspection
+          </h2>
+          <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:16px;">
+            Select any category below to filter the exhibition, or click any frame to launch the studio lightbox with <strong>Previous / Next</strong> controls and keyboard navigation (<strong>&larr;</strong>, <strong>&rarr;</strong>, <strong>Esc</strong>).
+          </p>
+          <p style="font-size:0.8rem; color:var(--text-subtle);">
+            * All imagery on this page consists of bespoke illustrative studio lookbook plates created for portfolio demonstration and is not presented as unverified client photography.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Sticky Category Filter Bar -->
+    <div class="gallery-filter-bar" role="region" aria-label="Filter Gallery Categories">
+      <div class="container gallery-filter-bar__inner">
+        <div class="filter-pills" role="group" aria-label="Lookbook Categories">
+          <button type="button" class="filter-pill is-active" data-gallery-filter="all" aria-pressed="true">All Collections</button>
+          <button type="button" class="filter-pill" data-gallery-filter="featured" aria-pressed="false">Featured Studio</button>
+          <button type="button" class="filter-pill" data-gallery-filter="hair" aria-pressed="false">Hair Styling</button>
+          <button type="button" class="filter-pill" data-gallery-filter="makeup" aria-pressed="false">Makeup</button>
+          <button type="button" class="filter-pill" data-gallery-filter="skincare" aria-pressed="false">Skincare</button>
+          <button type="button" class="filter-pill" data-gallery-filter="nails" aria-pressed="false">Nail Art</button>
+          <button type="button" class="filter-pill" data-gallery-filter="bridal" aria-pressed="false">Bridal Beauty</button>
+          <button type="button" class="filter-pill" data-gallery-filter="transformations" aria-pressed="false">Ritual Studies</button>
+        </div>
+
+        <span id="galleryCountBadge" style="font-size:0.84rem; font-weight:600; color:var(--deep-rose-brown);">
+          Showing 18 editorial frames
+        </span>
+      </div>
+    </div>
+
+    <!-- ====================================================================
+         3. FEATURED SALON PHOTOGRAPHY (Asymmetric Wide + Tall Spread)
+         ==================================================================== -->
+    <section class="section section--ivory" id="featured-photography" data-gallery-section="featured">
+      <div class="container">
+        <div class="editorial-split-header reveal">
+          <div class="editorial-split-header__left">
+            <span class="eyebrow eyebrow--left">01 · Featured Exhibition</span>
+            <h2 class="section-title">Signature <em>Studio Highlights</em></h2>
+            <p class="section-subtitle">
+              Our defining aesthetic across tranquil treatment suites, soft bridal luminosity, and silk-finish hair artistry.
+            </p>
+          </div>
+          <span class="demo-badge">Illustrative Lookbook Plates</span>
+        </div>
+
+        <div class="featured-spread">
+          <figure class="lookbook-frame reveal" tabindex="0" role="button"
+            data-lightbox-item
+            data-lb-src="assets/images/gallery-01-private-treatment-suite.jpg"
+            data-lb-alt="Illustrative editorial plate of the Private Rosewater Facial and Bridal Suite at ROSAVELLE STUDIO"
+            data-lb-cat="Featured Studio"
+            data-lb-title="Private Rosewater Facial & Bridal Suite"
+            data-lb-desc="Warm ivory walls, acoustic calm, and soft blush textiles designed for unhurried individual appointments.">
+            <img src="assets/images/gallery-01-private-treatment-suite.jpg" alt="Illustrative editorial plate of the Private Rosewater Facial and Bridal Suite at ROSAVELLE STUDIO" loading="lazy" />
+            <figcaption class="lookbook-frame__caption">
+              <div>
+                <span class="lookbook-frame__tag">Studio Architecture</span>
+                <h3 class="lookbook-frame__title">Private Rosewater &amp; Bridal Suite</h3>
+              </div>
+              <span class="lookbook-frame__zoom" aria-hidden="true">+</span>
+            </figcaption>
+          </figure>
+
+          <figure class="lookbook-frame reveal" tabindex="0" role="button"
+            data-lightbox-item
+            data-lb-src="assets/images/gallery-02-pearl-bridal-study.jpg"
+            data-lb-alt="Illustrative bridal beauty portrait study showing monochrome rose complexion and pearl accents"
+            data-lb-cat="Featured Studio"
+            data-lb-title="Monochrome Silk & Pearl Bridal Study"
+            data-lb-desc="Skin-true complexion layering paired with soft dusty-rose lip and cheek harmony.">
+            <img src="assets/images/gallery-02-pearl-bridal-study.jpg" alt="Illustrative bridal beauty portrait study showing monochrome rose complexion and pearl accents" loading="lazy" />
+            <figcaption class="lookbook-frame__caption">
+              <div>
+                <span class="lookbook-frame__tag">Editorial Study</span>
+                <h3 class="lookbook-frame__title">Monochrome Silk &amp; Pearl</h3>
+              </div>
+              <span class="lookbook-frame__zoom" aria-hidden="true">+</span>
+            </figcaption>
+          </figure>
+
+          <figure class="lookbook-frame reveal" tabindex="0" role="button"
+            data-lightbox-item
+            data-lb-src="assets/images/gallery-03-cashmere-balayage.jpg"
+            data-lb-alt="Illustrative hair lookbook plate showing cashmere balayage ribbons and soft waves"
+            data-lb-cat="Featured Studio"
+            data-lb-title="Cashmere Balayage & Soft Waves"
+            data-lb-desc="Hand-painted dimensional ribbons finished with a botanical gloss seal.">
+            <img src="assets/images/gallery-03-cashmere-balayage.jpg" alt="Illustrative hair lookbook plate showing cashmere balayage ribbons and soft waves" loading="lazy" />
+            <figcaption class="lookbook-frame__caption">
+              <div>
+                <span class="lookbook-frame__tag">Hair Artistry</span>
+                <h3 class="lookbook-frame__title">Cashmere Balayage Waves</h3>
+              </div>
+              <span class="lookbook-frame__zoom" aria-hidden="true">+</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. HAIR STYLING GALLERY (Varied Trio: Portrait + Wide + Medium)
+         ==================================================================== -->
+    <section class="section section--blush" id="hair-gallery" data-gallery-section="hair">
+      <div class="container">
+        <div class="editorial-split-header reveal">
+          <div class="editorial-split-header__left">
+            <span class="eyebrow eyebrow--left">02 · Hair Styling</span>
+            <h2 class="section-title">Movement, Gloss &amp; <em>Lived-In Color</em></h2>
+            <p class="section-subtitle">
+              Precision cuts, seamless balayage toning, and restorative keratin rituals crafted for natural bounce and shine.
+            </p>
+          </div>
+          <a href="services.html#hair" class="btn btn--outline btn--sm">View Hair Menu &rarr;</a>
+        </div>
+
+        <div class="editorial-trio">
+          <figure class="lookbook-frame reveal" tabindex="0" role="button"
+            data-lightbox-item
+            data-lb-src="assets/images/gallery-04-honey-rose-balayage.jpg"
+            data-lb-alt="Illustrative hair lookbook showing dimensional honey-rose balayage waves"
+            data-lb-cat="Hair Styling"
+            data-lb-title="Dimensional Honey-Rose Balayage"
+            data-lb-desc="Soft sunlit face-framing highlights blended smoothly into natural brunette roots.">
+            <img src="assets/images/gallery-04-honey-rose-balayage.jpg" alt="Illustrative hair lookbook showing dimensional honey-rose balayage waves" loading="lazy" />
+            <figcaption class="lookbook-frame__caption">
+              <div>
+                <span class="lookbook-frame__tag">Color &amp; Gloss</span>
+                <h3 class="lookbook-frame__title">Dimensional Honey-Rose Balayage</h3>
+              </div>
+              <span class="lookbook-frame__zoom" aria-hidden="true">+</span>
+            </figcaption>
+          </figure>
+
+          <figure class="lookbook-frame reveal" tabindex="0" role="button"
+            data-lightbox-item
+            data-lb-src="assets/images/gallery-05-velvet-blowout.jpg"
+            data-lb-alt="Illustrative landscape hair lookbook featuring velvet blowout and face-framing layers"
+            data-lb-cat="Hair Styling"
+            data-lb-title="Velvet Blowout & Face-Framing Layers"
+            data-lb-desc="Weightless volume and smooth cuticle alignment achieved without excessive heat.">
+            <img src="assets/images/gallery-05-velvet-blowout.jpg" alt="Illustrative landscape hair lookbook featuring velvet blowout and face-framing layers" loading="lazy" />
+            <figcaption class="lookbook-frame__caption">
+              <div>
+                <span class="lookbook-frame__tag">Cut &amp; Finish</span>
+                <h3 class="lookbook-frame__title">Velvet Blowout &amp; Layers</h3>
+              </div>
+              <span class="lookbook-frame__zoom" aria-hidden="true">+</span>
+            </figcaption>
+          </figure>
+
+          <figure class="lookbook-frame reveal" tabindex="0" role="button"
+            data-lightbox-item
+            data-lb-src="assets/images/gallery-06-keratin-shine.jpg"
+            data-lb-alt="Illustrative hair care plate depicting botanical keratin mirror-shine ritual"
+            data-lb-cat="Hair Styling"
+            data-lb-title="Botanical Keratin Mirror-Shine Ritual"
+            data-lb-desc="Deep amino-acid and rosehip conditioning mask for frizz-free softness.">
+            <img src="assets/images/gallery-06-keratin-shine.jpg" alt="Illustrative hair care plate depicting botanical keratin mirror-shine ritual" loading="lazy" />
+            <figcaption class="lookbook-frame__caption">
+              <div>
+                <span class="lookbook-frame__tag">Hair Spa</span>
+                <h3 class="lookbook-frame__title">Botanical Keratin Ritual</h3>
+              </div>
+              <span class="lookbook-frame__zoom" aria-hidden="true">+</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. MAKEUP GALLERY (Asymmetric Editorial Duo)
+         ==================================================================== -->
+    <section class="section section--ivory" id="makeup-gallery" data-gallery-section="makeup">
+      <div class="container">
+        <div class="editorial-split-header reveal">
+          <div class="editorial-split-header__left">
+            <span class="eyebrow eyebrow--left">03 · Makeup Artistry</span>
+            <h2 class="section-title">Skin-True <em>Luminosity</em></h2>
+            <p class="section-subtitle">
+              Breathable complexion layering, soft rose-bronze eyes, and editorial monochrome tones tailored to occasion lighting.
+            </p>
+          </div>
+          <a href="services.html#makeup" class="btn btn--outline btn--sm">View Makeup Menu &rarr;</a>
+        </div>
+
+        <div class="editorial-duo editorial-duo--reverse">
+          <figure class="lookbook-frame reveal" tabindex="0" role="button"
+            data-lightbox-item
+            data-lb-src="assets/images/gallery-07-nikah-complexion.jpg"
+            data-lb-alt="Illustrative portrait makeup plate showing luminous skin-true Nikah complexion"
+            data-lb-cat="Makeup Artistry"
+            data-lb-title="Luminous Skin-True Nikah Complexion"
+            data-lb-desc="Sheer serum foundation, feathered brows, and soft petal blush for daytime ceremonies.">
+            <img src="assets/images/gallery-07-nikah-complexion.jpg" alt="Illustrative portrait makeup plate showing luminous skin-true Nikah complexion" loading="lazy" />
+            <figcaption class="lookbook-frame__caption">
+              <div>
+                <span class="lookbook-frame__tag">Daytime Glam</span>
+                <h3 class="lookbook-frame__title">Skin-True Nikah Complexion</h3>
+              </div>
+              <span class="lookbook-frame__zoom" aria-hidden="true">+</span>
+            </figcaption>
+          </figure>
+
+          <figure class="lookbook-frame reveal" tabindex="0" role="button"
+            data-lightbox-item
+            data-lb-src="assets/images/gallery-08-champagne-evening.jpg"
+            data-lb-alt="Illustrative landscape makeup plate featuring champagne shimmer evening editorial look"
+            data-lb-cat="Makeup Artistry"
+            data-lb-title="Champagne Shimmer Evening Editorial"
+            data-lb-desc="Warm champagne lid highlights paired with softly diffused espresso liner and satin rose lips.">
+            <img src="assets/images/gallery-08-champagne-evening.jpg" alt="Illustrative landscape makeup plate featuring champagne shimmer evening editorial look" loading="lazy" />
+            <figcaption class="lookbook-frame__caption">
+              <div>
+                <span class="lookbook-frame__tag">Evening Occasion</span>
+                <h3 class="lookbook-frame__title">Champagne Shimmer Editorial</h3>
+              </div>
+              <span class="lookbook-frame__zoom" aria-hidden="true">+</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. SKINCARE GALLERY (Asymmetric Editorial Duo)
+         ==================================================================== -->
+    <section class="section section--blush" id="skincare-gallery" data-gallery-section="skincare">
+      <div class="container">
+        <div class="editorial-split-header reveal">
+          <div class="editorial-split-header__left">
+            <span class="eyebrow eyebrow--left">04 · Dermal Skincare</span>
+            <h2 class="section-title">Calm Barrier <em>Botanical Rituals</em></h2>
+            <p class="section-subtitle">
+              Rose hydrosol infusions, peptide serums, and rhythmic lymphatic massage designed to soothe and illuminate sensitive skin.
+            </p>
+          </div>
+          <a href="services.html#skincare" class="btn btn--outline btn--sm">View Skincare Menu &rarr;</a>
+        </div>
+
+        <div class="editorial-duo">
+          <figure class="lookbook-frame reveal" tabindex="0" role="button"
+            data-lightbox-item
+            data-lb-src="assets/images/gallery-09-rose-hydrosol.jpg"
+            data-lb-alt="Illustrative skincare plate depicting rose hydrosol and peptide barrier infusion treatment"
+            data-lb-cat="Dermal Skincare"
+            data-lb-title="Rose Hydrosol & Peptide Barrier Infusion"
+            data-lb-desc="Multi-layer botanical hydration paired with cooling rose-quartz compresses.">
+            <img src="assets/images/gallery-09-rose-hydrosol.jpg" alt="Illustrative skincare plate depicting rose hydrosol and peptide barrier infusion treatment" loading="lazy" />
+            <figcaption class="lookbook-frame__caption">
+              <div>
+                <span class="lookbook-frame__tag">Hydration Therapy</span>
+                <h3 class="lookbook-frame__title">Rose Hydrosol &amp; Peptide Infusion</h3>
+              </div>
+              <span class="lookbook-frame__zoom" aria-hidden="true">+</span>
+            </figcaption>
+          </figure>
+
+          <figure class="lookbook-frame reveal" tabindex="0" role="button"
+            data-lightbox-item
+            data-lb-src="assets/images/gallery-10-gua-sha-sculpting.jpg"
+            data-lb-alt="Illustrative skincare portrait plate showing lymphatic sculpting and gua sha facial ritual"
+            data-lb-cat="Dermal Skincare"
+            data-lb-title="Lymphatic Sculpting & Gua Sha Ritual"
+            data-lb-desc="Gentle contour-lifting massage to relieve facial tension and restore natural radiance.">
+            <img src="assets/images/gallery-10-gua-sha-sculpting.jpg" alt="Illustrative skincare portrait plate showing lymphatic sculpting and gua sha facial ritual" loading="lazy" />
+            <figcaption class="lookbook-frame__caption">
+              <div>
+                <span class="lookbook-frame__tag">Facial Sculpting</span>
+                <h3 class="lookbook-frame__title">Lymphatic Gua Sha Ritual</h3>
+              </div>
+              <span class="lookbook-frame__zoom" aria-hidden="true">+</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7. NAIL ART GALLERY (Reverse Asymmetric Duo)
+         ==================================================================== -->
+    <section class="section section--ivory" id="nails-gallery" data-gallery-section="nails">
+      <div class="container">
+        <div class="editorial-split-header reveal">
+          <div class="editorial-split-header__left">
+            <span class="eyebrow eyebrow--left">05 · Nail &amp; Hand Spa</span>
+            <h2 class="section-title">Minimalist <em>Pearl &amp; Rose Detail</em></h2>
+            <p class="section-subtitle">
+              Clean cuticle architecture, sheer glazed finishes, and restorative rosewater hand and foot spa care.
+            </p>
+          </div>
+          <a href="services.html#nails" class="btn btn--outline btn--sm">View Nail Menu &rarr;</a>
+        </div>
+
+        <div class="editorial-duo editorial-duo--reverse">
+          <figure class="lookbook-frame reveal" tabindex="0" role="button"
+            data-lightbox-item
+            data-lb-src="assets/images/gallery-11-pearl-micro-french.jpg"
+            data-lb-alt="Illustrative nail art plate showing glazed pearl and micro-French manicure"
+            data-lb-cat="Nail Art"
+            data-lb-title="Glazed Pearl & Micro-French Manicure"
+            data-lb-desc="Ultra-fine ivory tips layered over translucent blush builder gel.">
+            <img src="assets/images/gallery-11-pearl-micro-french.jpg" alt="Illustrative nail art plate showing glazed pearl and micro-French manicure" loading="lazy" />
+            <figcaption class="lookbook-frame__caption">
+              <div>
+                <span class="lookbook-frame__tag">Signature Nail Art</span>
+                <h3 class="lookbook-frame__title">Glazed Pearl &amp; Micro-French</h3>
+              </div>
+              <span class="lookbook-frame__zoom" aria-hidden="true">+</span>
+            </figcaption>
+          </figure>
+
+          <figure class="lookbook-frame reveal" tabindex="0" role="button"
+            data-lightbox-item
+            data-lb-src="assets/images/gallery-12-rose-petal-hand-spa.jpg"
+            data-lb-alt="Illustrative landscape spa plate depicting champagne rose petal hand soak and manicure"
+            data-lb-cat="Nail Art"
+            data-lb-title="Champagne Rose Petal Hand Spa"
+            data-lb-desc="Warm aromatic rosewater soak, sugar-silk exfoliation, and deeply nourishing shea massage.">
+            <img src="assets/images/gallery-12-rose-petal-hand-spa.jpg" alt="Illustrative landscape spa plate depicting champagne rose petal hand soak and manicure" loading="lazy" />
+            <figcaption class="lookbook-frame__caption">
+              <div>
+                <span class="lookbook-frame__tag">Hand &amp; Foot Spa</span>
+                <h3 class="lookbook-frame__title">Champagne Rose Hand Spa</h3>
+              </div>
+              <span class="lookbook-frame__zoom" aria-hidden="true">+</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         8. BRIDAL BEAUTY GALLERY (Editorial Bridal Spread)
+         ==================================================================== -->
+    <section class="section section--blush" id="bridal-gallery" data-gallery-section="bridal">
+      <div class="container">
+        <div class="editorial-split-header reveal">
+          <div class="editorial-split-header__left">
+            <span class="eyebrow eyebrow--left">06 · Bridal Beauty</span>
+            <h2 class="section-title">Couture <em>Bridal Suites</em></h2>
+            <p class="section-subtitle">
+              Cohesive hairstyling, dupatta anchoring, and timeless bridal artistry designed for enduring comfort across every ceremony.
+            </p>
+          </div>
+          <a href="services.html#bridal" class="btn btn--outline btn--sm">View Bridal Suites &rarr;</a>
+        </div>
+
+        <div class="editorial-duo editorial-duo--reverse">
+          <figure class="lookbook-frame reveal" tabindex="0" role="button"
+            data-lightbox-item
+            data-lb-src="assets/images/gallery-13-baraat-bridal.jpg"
+            data-lb-alt="Illustrative bridal portrait study depicting Baraat crimson and gold heritage glow"
+            data-lb-cat="Bridal Beauty"
+            data-lb-title="Baraat Crimson & Gold Heritage Glow"
+            data-lb-desc="Velvet-matte longwear base balanced with warm champagne-gold lids and classic crimson lip.">
+            <img src="assets/images/gallery-13-baraat-bridal.jpg" alt="Illustrative bridal portrait study depicting Baraat crimson and gold heritage glow" loading="lazy" />
+            <figcaption class="lookbook-frame__caption">
+              <div>
+                <span class="lookbook-frame__tag">Signature Bridal</span>
+                <h3 class="lookbook-frame__title">Baraat Heritage Glow</h3>
+              </div>
+              <span class="lookbook-frame__zoom" aria-hidden="true">+</span>
+            </figcaption>
+          </figure>
+
+          <figure class="lookbook-frame reveal" tabindex="0" role="button"
+            data-lightbox-item
+            data-lb-src="assets/images/gallery-14-walima-chignon.jpg"
+            data-lb-alt="Illustrative bridal hairstyling plate depicting Walima pastel chignon with fresh jasmine"
+            data-lb-cat="Bridal Beauty"
+            data-lb-title="Walima Pastel Chignon & Fresh Jasmine"
+            data-lb-desc="Softly textured low bun engineered for effortless dupatta balance and floral elegance.">
+            <img src="assets/images/gallery-14-walima-chignon.jpg" alt="Illustrative bridal hairstyling plate depicting Walima pastel chignon with fresh jasmine" loading="lazy" />
+            <figcaption class="lookbook-frame__caption">
+              <div>
+                <span class="lookbook-frame__tag">Bridal Hairstyling</span>
+                <h3 class="lookbook-frame__title">Walima Chignon &amp; Fresh Jasmine</h3>
+              </div>
+              <span class="lookbook-frame__zoom" aria-hidden="true">+</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         9. BEFORE-AND-AFTER ILLUSTRATIVE RITUAL STUDIES
+         ==================================================================== -->
+    <section class="section section--ivory" id="before-after-studies" data-gallery-section="transformations">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">07 · Technique Studies</span>
+          <h2 class="section-title">Illustrative <em>Before &amp; After Studies</em></h2>
+          <p class="section-subtitle">
+            Visualizing how our multi-step botanical facials and gloss-toning hair rituals restore hydration, smoothness, and light reflection. <span class="demo-badge">Illustrative Demo Studies — Not Real Client Photos</span>
+          </p>
+        </div>
+
+        <div class="ba-grid">
+          <article class="ba-study-card reveal">
+            <div class="ba-pair">
+              <figure class="lookbook-frame" tabindex="0" role="button"
+                data-lightbox-item
+                data-lb-src="assets/images/gallery-15-facial-before.jpg"
+                data-lb-alt="Illustrative study step 1 showing pre-ritual skin dryness and surface dullness"
+                data-lb-cat="Illustrative Study · Skincare"
+                data-lb-title="Study 01 (Before): Pre-Ritual Dryness & Dullness"
+                data-lb-desc="Illustrative demonstration plate depicting dehydrated surface texture prior to enzymatic prep and rose hydrosol infusion.">
+                <img src="assets/images/gallery-15-facial-before.jpg" alt="Illustrative study step 1 showing pre-ritual skin dryness and surface dullness" loading="lazy" />
+                <figcaption class="lookbook-frame__caption" style="padding:10px 12px;">
+                  <div>
+                    <span class="lookbook-frame__tag">Step 01 · Before</span>
+                    <h3 class="lookbook-frame__title" style="font-size:1.05rem;">Surface Dryness</h3>
+                  </div>
+                </figcaption>
+              </figure>
+
+              <figure class="lookbook-frame" tabindex="0" role="button"
+                data-lightbox-item
+                data-lb-src="assets/images/gallery-16-facial-after.jpg"
+                data-lb-alt="Illustrative study step 2 showing post-botanical rose facial dewy finish"
+                data-lb-cat="Illustrative Study · Skincare"
+                data-lb-title="Study 01 (After): Post-Botanical Rose Facial Dewy Finish"
+                data-lb-desc="Illustrative demonstration plate showing calm, plumped barrier hydration following peptide serum layering.">
+                <img src="assets/images/gallery-16-facial-after.jpg" alt="Illustrative study step 2 showing post-botanical rose facial dewy finish" loading="lazy" />
+                <figcaption class="lookbook-frame__caption" style="padding:10px 12px;">
+                  <div>
+                    <span class="lookbook-frame__tag">Step 02 · After</span>
+                    <h3 class="lookbook-frame__title" style="font-size:1.05rem;">Dewy Barrier Glow</h3>
+                  </div>
+                </figcaption>
+              </figure>
+            </div>
+            <h3 class="ba-study-card__title">Botanical Rose &amp; Peptide Hydration Study</h3>
+            <p class="ba-study-card__desc">
+              Illustrates the transition from fatigued, dehydrated skin to calm, light-reflective clarity after a 60-minute barrier-first facial. <em>(Illustrative portfolio graphic.)</em>
+            </p>
+          </article>
+
+          <article class="ba-study-card reveal">
+            <div class="ba-pair">
+              <figure class="lookbook-frame" tabindex="0" role="button"
+                data-lightbox-item
+                data-lb-src="assets/images/gallery-17-hair-before.jpg"
+                data-lb-alt="Illustrative study step 1 showing pre-toning brassy ends and frizz"
+                data-lb-cat="Illustrative Study · Hair"
+                data-lb-title="Study 02 (Before): Pre-Toning Brassy Ends & Frizz"
+                data-lb-desc="Illustrative demonstration plate depicting uneven warmth and cuticle dryness prior to gloss toning.">
+                <img src="assets/images/gallery-17-hair-before.jpg" alt="Illustrative study step 1 showing pre-toning brassy ends and frizz" loading="lazy" />
+                <figcaption class="lookbook-frame__caption" style="padding:10px 12px;">
+                  <div>
+                    <span class="lookbook-frame__tag">Step 01 · Before</span>
+                    <h3 class="lookbook-frame__title" style="font-size:1.05rem;">Uneven Warmth</h3>
+                  </div>
+                </figcaption>
+              </figure>
+
+              <figure class="lookbook-frame" tabindex="0" role="button"
+                data-lightbox-item
+                data-lb-src="assets/images/gallery-18-hair-after.jpg"
+                data-lb-alt="Illustrative study step 2 showing post-balayage gloss and silk blowout"
+                data-lb-cat="Illustrative Study · Hair"
+                data-lb-title="Study 02 (After): Post-Balayage Gloss & Silk Blowout"
+                data-lb-desc="Illustrative demonstration plate showing neutral cashmere dimension and smooth cuticle shine.">
+                <img src="assets/images/gallery-18-hair-after.jpg" alt="Illustrative study step 2 showing post-balayage gloss and silk blowout" loading="lazy" />
+                <figcaption class="lookbook-frame__caption" style="padding:10px 12px;">
+                  <div>
+                    <span class="lookbook-frame__tag">Step 02 · After</span>
+                    <h3 class="lookbook-frame__title" style="font-size:1.05rem;">Cashmere Gloss Finish</h3>
+                  </div>
+                </figcaption>
+              </figure>
+            </div>
+            <h3 class="ba-study-card__title">Dimensional Balayage &amp; Gloss Seal Study</h3>
+            <p class="ba-study-card__desc">
+              Illustrates how custom demi-permanent gloss toning neutralizes brassiness and seals the hair cuticle for fluid movement. <em>(Illustrative portfolio graphic.)</em>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         10. APPOINTMENT CTA
+         ==================================================================== -->
+    <section class="section section--blush" id="gallery-cta">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <span class="eyebrow">Inspired By A Look?</span>
+          <h2 class="cta-panel__title">Reserve Your <em>Custom Consultation</em></h2>
+          <p class="cta-panel__text">
+            Bring your favorite lookbook references to your session—our specialists will tailor tones, textures, and formulations to suit your natural features.
+          </p>
+          <div class="cta-panel__actions">
+            <button type="button" class="btn btn--primary" data-open-booking>
+              Book Appointment
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+            <a href="experts.html" class="btn btn--outline">
+              Meet Our Specialists
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       11. SHARED FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-brand__logo">
+            <img src="assets/icons/rose-emblem.svg" alt="" width="42" height="42" />
+            <span>
+              <span class="footer-brand__name">ROSAVELLE</span>
+              <span class="footer-brand__sub">STUDIO</span>
+            </span>
+          </a>
+          <p class="footer-brand__tagline">Where Beauty Meets Elegance</p>
+          <p class="footer-brand__desc">
+            An editorial beauty, hair, and skincare sanctuary dedicated to refined artistry, calm rituals, and individualized care.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services &amp; Pricing</a></li>
+            <li><a href="experts.html">Our Experts</a></li>
+            <li><a href="gallery.html">Lookbook Gallery</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Departments</h3>
+          <ul class="footer-links">
+            <li><a href="services.html#hair">Hair Services</a></li>
+            <li><a href="services.html#makeup">Makeup Services</a></li>
+            <li><a href="services.html#skincare">Skincare &amp; Facials</a></li>
+            <li><a href="services.html#nails">Nail &amp; Hand Spa</a></li>
+            <li><a href="services.html#beauty-care">Beauty Care &amp; Brows</a></li>
+            <li><a href="services.html#bridal">Bridal Suites</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Studio Hours &amp; Info</h3>
+          <ul class="footer-info">
+            <li><strong>Hours (Illustrative):</strong><br />Tue – Sun: 11:00 AM – 8:00 PM<br />Monday: By Private Appointment</li>
+            <li><strong>Location &amp; Contact:</strong><br />Official studio address, phone, and WhatsApp details will be published upon studio launch.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ROSAVELLE STUDIO. All rights reserved.</p>
+        <p>Sample PKR pricing, specialist profiles &amp; visuals shown are illustrative demo content.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       FULLSCREEN ACCESSIBLE LIGHTBOX MODAL
+       ====================================================================== -->
+  <div class="lightbox" id="studioLightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" aria-hidden="true">
+    <div class="lightbox__backdrop" data-lb-close></div>
+    <div class="lightbox__stage">
+      <button type="button" class="lightbox__close" id="lbCloseBtn" aria-label="Close Lightbox">&times;</button>
+
+      <div class="lightbox__media-wrap">
+        <button type="button" class="lightbox__nav lightbox__nav--prev" id="lbPrevBtn" aria-label="Previous Image">
+          &larr;
+        </button>
+        <img id="lbImage" src="assets/images/gallery-01-private-treatment-suite.jpg" alt="" />
+        <button type="button" class="lightbox__nav lightbox__nav--next" id="lbNextBtn" aria-label="Next Image">
+          &rarr;
+        </button>
+      </div>
+
+      <div class="lightbox__footer">
+        <div>
+          <span class="lookbook-frame__tag" id="lbCategory">Category</span>
+          <h3 id="lbTitle" style="font-family:var(--font-heading); font-size:1.55rem; font-weight:600;">Image Title</h3>
+          <p id="lbCaption" style="font-size:0.88rem; color:var(--text-muted); margin-top:4px;"></p>
+        </div>
+        <div style="display:flex; align-items:center; gap:12px;">
+          <span class="lightbox__counter" id="lbCounter">1 / 18</span>
+          <button type="button" class="btn btn--primary btn--sm" data-open-booking data-lb-close>
+            Book Similar Look
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       SHARED INTERACTIVE APPOINTMENT MODAL
+       ====================================================================== -->
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" aria-hidden="true">
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" aria-label="Close Booking Modal">&times;</button>
+      <span class="eyebrow eyebrow--left" style="margin-bottom:8px;">Appointment Request</span>
+      <h2 class="section-title" id="bookingModalTitle" style="font-size:2rem; margin-bottom:8px;">Reserve Your <em>Session</em></h2>
+      <p style="font-size:0.88rem; color:var(--text-muted);">
+        Select your preferred specialist and treatment below. <span class="demo-badge">Client-Side Demo Form</span>
+      </p>
+
+      <form id="appointmentForm" novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="bookingName">Full Name *</label>
+            <input type="text" id="bookingName" name="fullName" class="form-control" placeholder="e.g. Ayesha Khan" required />
+            <span class="form-error" id="errFullName"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="bookingPhone">Phone / WhatsApp *</label>
+            <input type="tel" id="bookingPhone" name="phone" class="form-control" placeholder="e.g. 0300-0000000" required />
+            <span class="form-error" id="errPhone"></span>
+          </div>
+
+          <div class="form-group form-group--full">
+            <label for="bookingExpert">Preferred Available Specialist</label>
+            <select id="bookingExpert" name="expert" class="form-control">
+              <option value="First Available Specialist">First Available Specialist</option>
+              <option value="Ayesha Tariq — Creative Hair Director">Ayesha Tariq — Creative Hair Director (Hair)</option>
+              <option value="Hira Mahmood — Lead Dermal Esthetician">Hira Mahmood — Lead Dermal Esthetician (Skincare)</option>
+              <option value="Zainab Raza — Senior Bridal & Editorial Artist">Zainab Raza — Senior Bridal &amp; Editorial Artist (Makeup)</option>
+              <option value="Mahnoor Nasir — Senior Nail & Hand Spa Artist">Mahnoor Nasir — Senior Nail &amp; Hand Spa Artist (Nails)</option>
+              <option value="Sana Khalid — Brow & Gentle Beauty Specialist">Sana Khalid — Brow &amp; Gentle Beauty Specialist (Beauty Care)</option>
+            </select>
+          </div>
+
+          <div class="form-group form-group--full">
+            <label for="bookingService">Select Service or Package (Sample PKR) *</label>
+            <select id="bookingService" name="service" class="form-control" required>
+              <option value="">-- Choose a Treatment --</option>
+              <option value="Botanical Rose & Peptide Glow Facial (PKR 6,500)">Botanical Rose &amp; Peptide Glow Facial — PKR 6,500</option>
+              <option value="Signature Precision Haircut & Blowdry (PKR 3,500)">Signature Precision Haircut &amp; Blowdry — PKR 3,500</option>
+              <option value="Dimensional Balayage & Gloss Toning (PKR 14,500)">Dimensional Balayage &amp; Gloss Toning — PKR 14,500</option>
+              <option value="Silk Infusion Keratin & Scalp Ritual (PKR 5,500)">Silk Infusion Keratin &amp; Scalp Ritual — PKR 5,500</option>
+              <option value="Engagement & Nikah Signature Glam (PKR 18,500)">Engagement &amp; Nikah Signature Glam — PKR 18,500</option>
+              <option value="Soft Rose Evening & Party Makeup (PKR 11,000)">Soft Rose Evening &amp; Party Makeup — PKR 11,000</option>
+              <option value="Champagne Rose Spa Manicure (PKR 3,200)">Champagne Rose Spa Manicure — PKR 3,200</option>
+              <option value="Minimalist French & Pearl Nail Art (PKR 4,800)">Minimalist French &amp; Pearl Nail Art — PKR 4,800</option>
+              <option value="Bespoke Brow Mapping, Shaping & Tint (PKR 2,400)">Bespoke Brow Mapping, Shaping &amp; Tint — PKR 2,400</option>
+              <option value="Afternoon Radiance Package (PKR 9,500)">Package: Afternoon Radiance — PKR 9,500</option>
+              <option value="Rosavelle Signature Edit Package (PKR 16,500)">Package: Rosavelle Signature Edit — PKR 16,500</option>
+              <option value="Bridal Elegance Journey (PKR 45,000)">Package: Bridal Elegance Journey — PKR 45,000</option>
+            </select>
+            <span class="form-error" id="errService"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="bookingDate">Preferred Date *</label>
+            <input type="date" id="bookingDate" name="date" class="form-control" required />
+            <span class="form-error" id="errDate"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="bookingTime">Preferred Time *</label>
+            <select id="bookingTime" name="time" class="form-control" required>
+              <option value="">-- Select Time --</option>
+              <option value="11:30 AM">11:30 AM</option>
+              <option value="01:30 PM">01:30 PM</option>
+              <option value="03:30 PM">03:30 PM</option>
+              <option value="05:30 PM">05:30 PM</option>
+              <option value="07:00 PM">07:00 PM</option>
+            </select>
+            <span class="form-error" id="errTime"></span>
+          </div>
+
+          <div class="form-group form-group--full">
+            <label for="bookingNotes">Notes or Promo Code (Optional)</label>
+            <input type="text" id="bookingNotes" name="notes" class="form-control" placeholder="e.g. ROSAVELLE15 or skin sensitivity notes" />
+          </div>
+        </div>
+
+        <div style="margin-top:22px;">
+          <button type="submit" class="btn btn--primary" style="width:100%;">Confirm Appointment Request</button>
+        </div>
+
+        <div class="form-status" id="bookingStatus" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

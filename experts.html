@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Experts | ROSAVELLE STUDIO — Where Beauty Meets Elegance</title>
+  <meta name="description" content="Meet the ROSAVELLE STUDIO specialists in hair artistry, dermal skincare, bridal makeup, nail spa, and brow care. Illustrative demo team profiles." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ======================================================================
+       SHARED HEADER & NAVIGATION
+       ====================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Rosavelle Studio Home">
+        <img src="assets/icons/rose-emblem.svg" alt="Rosavelle Studio Rose Emblem" class="brand-logo__icon" />
+        <span class="brand-logo__text">
+          <span class="brand-logo__name">ROSAVELLE</span>
+          <span class="brand-logo__sub">STUDIO</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="main-nav__list">
+          <li class="main-nav__item">
+            <a href="index.html" class="main-nav__link" data-nav-link>Home</a>
+          </li>
+          <li class="main-nav__item">
+            <a href="about.html" class="main-nav__link" data-nav-link>About</a>
+          </li>
+          <li class="main-nav__item main-nav__item--has-dropdown">
+            <a href="services.html" class="main-nav__link" data-nav-link>
+              Services
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </a>
+            <div class="nav-dropdown" role="menu">
+              <a href="services.html#hair" role="menuitem">Hair Services <span>&rarr;</span></a>
+              <a href="services.html#makeup" role="menuitem">Makeup Services <span>&rarr;</span></a>
+              <a href="services.html#skincare" role="menuitem">Skincare <span>&rarr;</span></a>
+              <a href="services.html#nails" role="menuitem">Nails <span>&rarr;</span></a>
+              <a href="services.html#beauty-care" role="menuitem">Beauty Care <span>&rarr;</span></a>
+              <a href="services.html#bridal" role="menuitem">Bridal Services <span>&rarr;</span></a>
+            </div>
+          </li>
+          <li class="main-nav__item">
+            <a href="experts.html" class="main-nav__link" data-nav-link>Our Experts</a>
+          </li>
+          <li class="main-nav__item">
+            <a href="gallery.html" class="main-nav__link" data-nav-link>Gallery</a>
+          </li>
+          <li class="main-nav__item">
+            <a href="contact.html" class="main-nav__link" data-nav-link>Contact</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn--primary btn--sm btn--header-cta" data-open-booking>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+          Book Appointment
+        </button>
+
+        <button type="button" class="mobile-toggle" id="mobileMenuToggle" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" id="mobileDrawerBackdrop"></div>
+    <div class="mobile-drawer__panel">
+      <div>
+        <div class="mobile-drawer__top">
+          <a href="index.html" class="brand-logo">
+            <img src="assets/icons/rose-emblem.svg" alt="" class="brand-logo__icon" />
+            <span class="brand-logo__text">
+              <span class="brand-logo__name">ROSAVELLE</span>
+              <span class="brand-logo__sub">STUDIO</span>
+            </span>
+          </a>
+          <button type="button" class="mobile-drawer__close" id="mobileDrawerClose" aria-label="Close Menu">&times;</button>
+        </div>
+
+        <nav class="mobile-drawer__nav" aria-label="Mobile Navigation">
+          <a href="index.html" class="mobile-drawer__link" data-nav-link>Home</a>
+          <a href="about.html" class="mobile-drawer__link" data-nav-link>About Us</a>
+          <a href="services.html" class="mobile-drawer__link" data-nav-link>Services</a>
+          <a href="experts.html" class="mobile-drawer__link" data-nav-link>Our Experts</a>
+          <a href="gallery.html" class="mobile-drawer__link" data-nav-link>Gallery</a>
+          <a href="contact.html" class="mobile-drawer__link" data-nav-link>Contact Us</a>
+        </nav>
+      </div>
+
+      <button type="button" class="btn btn--primary" style="width:100%;" data-open-booking>
+        Book Appointment
+      </button>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ====================================================================
+         1. OUR EXPERTS HERO
+         ==================================================================== -->
+    <section class="experts-hero">
+      <div class="container experts-hero__layout">
+        <div>
+          <span class="eyebrow eyebrow--left">The Studio Collective</span>
+          <h1 class="experts-hero__title">
+            Artisans of Calm, <em>Craft &amp; Radiance.</em>
+          </h1>
+          <p style="font-size:1.05rem; color:var(--text-muted); max-width:560px; margin-bottom:26px;">
+            Behind every ROSAVELLE STUDIO ritual is a dedicated specialist trained in unhurried consultation, gentle formulation, and tailored artistry. Explore our collective and book directly with your preferred professional.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:14px; align-items:center;">
+            <a href="#experts-roster" class="btn btn--primary">Explore Specialist Profiles</a>
+            <span class="demo-badge">Illustrative Portfolio Profiles</span>
+          </div>
+        </div>
+
+        <aside class="experts-hero__aside">
+          <span class="eyebrow eyebrow--left" style="margin-bottom:6px;">Studio Ethos</span>
+          <blockquote class="experts-hero__quote">
+            “True beauty artistry begins with listening—observing skin texture, hair movement, and personal comfort before lifting a single brush.”
+          </blockquote>
+          <p style="font-size:0.86rem; color:var(--text-muted);">
+            All specialist biographies, experience notes, and availability schedules presented on this page are fictional demo profiles created for portfolio preview.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. INTRODUCTION TO THE BEAUTY TEAM & 3–7. BEAUTICIAN PROFILE CARDS
+         ==================================================================== -->
+    <section class="section section--ivory" id="experts-roster">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Meet The Specialists</span>
+          <h2 class="section-title">Dedicated <em>Beauty Professionals</em></h2>
+          <p class="section-subtitle">
+            Filter by department or availability, inspect full biographies and service menus, and reserve directly with your chosen expert. <span class="demo-badge">Fictional Demo Roster</span>
+          </p>
+        </div>
+
+        <!-- Department & Availability Filter Bar -->
+        <div class="experts-toolbar" role="region" aria-label="Filter Experts by Department and Availability">
+          <div class="filter-pills" role="group" aria-label="Specialist Departments">
+            <button type="button" class="filter-pill is-active" data-expert-dept="all" aria-pressed="true">All Specialists (6)</button>
+            <button type="button" class="filter-pill" data-expert-dept="hair" aria-pressed="false">Hair</button>
+            <button type="button" class="filter-pill" data-expert-dept="makeup" aria-pressed="false">Makeup</button>
+            <button type="button" class="filter-pill" data-expert-dept="skincare" aria-pressed="false">Skincare</button>
+            <button type="button" class="filter-pill" data-expert-dept="nails" aria-pressed="false">Nails</button>
+            <button type="button" class="filter-pill" data-expert-dept="beauty-care" aria-pressed="false">Beauty Care</button>
+            <button type="button" class="filter-pill" data-expert-dept="bridal" aria-pressed="false">Bridal</button>
+          </div>
+
+          <div class="catalog-toolbar__options">
+            <label class="toggle-label">
+              <input type="checkbox" id="expertsAvailOnlyToggle" />
+              <span>Available specialists only</span>
+            </label>
+            <span id="expertsCountLabel" style="font-size:0.84rem; font-weight:600; color:var(--deep-rose-brown);">
+              Showing 6 of 6 specialists
+            </span>
+          </div>
+        </div>
+
+        <!-- Horizontal Specialist Cards Grid -->
+        <div class="roster-grid" id="expertsRosterGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         8. AVAILABILITY INFORMATION & CONSULTATION SCHEDULING
+         ==================================================================== -->
+    <section class="section section--blush" id="experts-availability">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Studio Scheduling</span>
+          <h2 class="section-title">Specialist <em>Availability &amp; Hours</em></h2>
+          <p class="section-subtitle">
+            We stagger appointment slots across departments so your specialist remains focused solely on your session. <span class="demo-badge">Illustrative Schedule</span>
+          </p>
+        </div>
+
+        <div class="schedule-grid">
+          <article class="schedule-card reveal">
+            <p class="schedule-card__dept">Hair, Skincare &amp; Nails</p>
+            <h3 class="schedule-card__title">Tuesday – Sunday</h3>
+            <p>
+              Regular studio hours run from <strong>11:00 AM to 8:00 PM</strong>. Morning slots (11:00 AM – 2:00 PM) are ideal for multi-step facials and hair color rituals.
+            </p>
+          </article>
+
+          <article class="schedule-card reveal">
+            <p class="schedule-card__dept">Bridal &amp; Event Suites</p>
+            <h3 class="schedule-card__title">By Private Reservation</h3>
+            <p>
+              Senior bridal makeup and hair specialists reserve dedicated 2.5-to-3-hour private suite windows, including early-morning event call times upon request.
+            </p>
+          </article>
+
+          <article class="schedule-card reveal">
+            <p class="schedule-card__dept">Mondays &amp; Off-Site</p>
+            <h3 class="schedule-card__title">Private Consultations</h3>
+            <p>
+              Mondays are reserved for bridal trials, patch tests, and studio hygiene resets. If a specialist is temporarily unavailable, any available team member can be selected in booking.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         9. WHY OUR PROFESSIONALS STAND OUT
+         ==================================================================== -->
+    <section class="section section--ivory" id="experts-standards">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Craftsmanship &amp; Care</span>
+          <h2 class="section-title">Why Our <em>Professionals Stand Out</em></h2>
+          <p class="section-subtitle">
+            Every ROSAVELLE specialist upholds four shared commitments across hair, skin, nails, and bridal artistry.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M9 12l2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Consultation First</h3>
+            <p class="pillar-card__text">
+              Each specialist begins with a 10-to-15-minute diagnostic conversation covering hair history, skin barrier sensitivity, and occasion lighting.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2l.9-5.5-4-3.9 5.5-.8L12 3z"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Skin-True Restraint</h3>
+            <p class="pillar-card__text">
+              Our artists favor luminous, breathable finishes and flattering dimension over heavy, mask-like application.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Verified Hygiene</h3>
+            <p class="pillar-card__text">
+              Single-use applicators, autoclave-sterilized metal implements, and fresh linens are prepared before every client arrives.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Unhurried Pacing</h3>
+            <p class="pillar-card__text">
+              Generous buffer times between bookings ensure your session never feels rushed or double-booked.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         10. APPOINTMENT CTA
+         ==================================================================== -->
+    <section class="section section--blush" id="experts-cta">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <span class="eyebrow">Personalized Matching</span>
+          <h2 class="cta-panel__title">Book With Your <em>Preferred Specialist</em></h2>
+          <p class="cta-panel__text">
+            Choose any available artisan directly in the appointment form or let our studio concierge match you based on your desired treatment.
+          </p>
+          <div class="cta-panel__actions">
+            <button type="button" class="btn btn--primary" data-open-booking>
+              Select Specialist &amp; Book
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+            <a href="services.html" class="btn btn--outline">
+              Browse Full Service Menu
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       11. SHARED FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-brand__logo">
+            <img src="assets/icons/rose-emblem.svg" alt="" width="42" height="42" />
+            <span>
+              <span class="footer-brand__name">ROSAVELLE</span>
+              <span class="footer-brand__sub">STUDIO</span>
+            </span>
+          </a>
+          <p class="footer-brand__tagline">Where Beauty Meets Elegance</p>
+          <p class="footer-brand__desc">
+            An editorial beauty, hair, and skincare sanctuary dedicated to refined artistry, calm rituals, and individualized care.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services &amp; Pricing</a></li>
+            <li><a href="experts.html">Our Experts</a></li>
+            <li><a href="gallery.html">Lookbook Gallery</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Departments</h3>
+          <ul class="footer-links">
+            <li><a href="services.html#hair">Hair Services</a></li>
+            <li><a href="services.html#makeup">Makeup Services</a></li>
+            <li><a href="services.html#skincare">Skincare &amp; Facials</a></li>
+            <li><a href="services.html#nails">Nail &amp; Hand Spa</a></li>
+            <li><a href="services.html#beauty-care">Beauty Care &amp; Brows</a></li>
+            <li><a href="services.html#bridal">Bridal Suites</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Studio Hours &amp; Info</h3>
+          <ul class="footer-info">
+            <li><strong>Hours (Illustrative):</strong><br />Tue – Sun: 11:00 AM – 8:00 PM<br />Monday: By Private Appointment</li>
+            <li><strong>Location &amp; Contact:</strong><br />Official studio address, phone, and WhatsApp details will be published upon studio launch.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ROSAVELLE STUDIO. All rights reserved.</p>
+        <p>Sample PKR pricing, specialist profiles &amp; visuals shown are illustrative demo content.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       FULL EXPERT BIOGRAPHY MODAL
+       ====================================================================== -->
+  <div class="modal" id="expertBioModal" role="dialog" aria-modal="true" aria-labelledby="bioModalName" aria-hidden="true">
+    <div class="modal__backdrop" data-bio-close></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-bio-close aria-label="Close Biography">&times;</button>
+      <span class="eyebrow eyebrow--left" id="bioModalRole" style="margin-bottom:6px;">Specialist Role</span>
+      <h2 class="section-title" id="bioModalName" style="font-size:2rem; margin-bottom:6px;">Specialist Name</h2>
+
+      <div class="details-meta-bar">
+        <span id="bioModalExp" style="font-size:0.86rem; font-weight:600; color:var(--deep-rose-brown);">Experience</span>
+        <span id="bioModalAvail"></span>
+      </div>
+
+      <p id="bioModalText" style="font-size:0.94rem; color:var(--text-muted); margin-bottom:18px;"></p>
+
+      <h3 style="font-family:var(--font-heading); font-size:1.25rem; font-weight:600; margin-bottom:8px;">Core Specializations</h3>
+      <div class="spec-chips" id="bioModalSpecs" style="margin-bottom:18px;"></div>
+
+      <h3 style="font-family:var(--font-heading); font-size:1.25rem; font-weight:600; margin-bottom:8px;">Signature Services Offered</h3>
+      <ul class="artisan-card__services" id="bioModalServices" style="margin-bottom:18px;"></ul>
+
+      <div class="details-aftercare">
+        <strong>Studio Schedule:</strong> <span id="bioModalSchedule"></span>
+      </div>
+
+      <button type="button" class="btn btn--primary" id="bioModalBookBtn" style="width:100%;" data-open-booking>
+        Book With This Expert
+      </button>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       SHARED INTERACTIVE APPOINTMENT MODAL (With Specialist Selection)
+       ====================================================================== -->
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" aria-hidden="true">
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" aria-label="Close Booking Modal">&times;</button>
+      <span class="eyebrow eyebrow--left" style="margin-bottom:8px;">Appointment Request</span>
+      <h2 class="section-title" id="bookingModalTitle" style="font-size:2rem; margin-bottom:8px;">Reserve Your <em>Session</em></h2>
+      <p style="font-size:0.88rem; color:var(--text-muted);">
+        Select your preferred specialist and treatment below. <span class="demo-badge">Client-Side Demo Form</span>
+      </p>
+
+      <form id="appointmentForm" novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="bookingName">Full Name *</label>
+            <input type="text" id="bookingName" name="fullName" class="form-control" placeholder="e.g. Ayesha Khan" required />
+            <span class="form-error" id="errFullName"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="bookingPhone">Phone / WhatsApp *</label>
+            <input type="tel" id="bookingPhone" name="phone" class="form-control" placeholder="e.g. 0300-0000000" required />
+            <span class="form-error" id="errPhone"></span>
+          </div>
+
+          <div class="form-group form-group--full">
+            <label for="bookingExpert">Preferred Available Specialist</label>
+            <select id="bookingExpert" name="expert" class="form-control">
+              <option value="First Available Specialist">First Available Specialist</option>
+              <option value="Ayesha Tariq — Creative Hair Director">Ayesha Tariq — Creative Hair Director (Hair)</option>
+              <option value="Hira Mahmood — Lead Dermal Esthetician">Hira Mahmood — Lead Dermal Esthetician (Skincare)</option>
+              <option value="Zainab Raza — Senior Bridal & Editorial Artist">Zainab Raza — Senior Bridal &amp; Editorial Artist (Makeup)</option>
+              <option value="Mahnoor Nasir — Senior Nail & Hand Spa Artist">Mahnoor Nasir — Senior Nail &amp; Hand Spa Artist (Nails)</option>
+              <option value="Sana Khalid — Brow & Gentle Beauty Specialist">Sana Khalid — Brow &amp; Gentle Beauty Specialist (Beauty Care)</option>
+            </select>
+          </div>
+
+          <div class="form-group form-group--full">
+            <label for="bookingService">Select Service or Package (Sample PKR) *</label>
+            <select id="bookingService" name="service" class="form-control" required>
+              <option value="">-- Choose a Treatment --</option>
+              <option value="Botanical Rose & Peptide Glow Facial (PKR 6,500)">Botanical Rose &amp; Peptide Glow Facial — PKR 6,500</option>
+              <option value="Signature Precision Haircut & Blowdry (PKR 3,500)">Signature Precision Haircut &amp; Blowdry — PKR 3,500</option>
+              <option value="Dimensional Balayage & Gloss Toning (PKR 14,500)">Dimensional Balayage &amp; Gloss Toning — PKR 14,500</option>
+              <option value="Silk Infusion Keratin & Scalp Ritual (PKR 5,500)">Silk Infusion Keratin &amp; Scalp Ritual — PKR 5,500</option>
+              <option value="Engagement & Nikah Signature Glam (PKR 18,500)">Engagement &amp; Nikah Signature Glam — PKR 18,500</option>
+              <option value="Soft Rose Evening & Party Makeup (PKR 11,000)">Soft Rose Evening &amp; Party Makeup — PKR 11,000</option>
+              <option value="Champagne Rose Spa Manicure (PKR 3,200)">Champagne Rose Spa Manicure — PKR 3,200</option>
+              <option value="Minimalist French & Pearl Nail Art (PKR 4,800)">Minimalist French &amp; Pearl Nail Art — PKR 4,800</option>
+              <option value="Bespoke Brow Mapping, Shaping & Tint (PKR 2,400)">Bespoke Brow Mapping, Shaping &amp; Tint — PKR 2,400</option>
+              <option value="Afternoon Radiance Package (PKR 9,500)">Package: Afternoon Radiance — PKR 9,500</option>
+              <option value="Rosavelle Signature Edit Package (PKR 16,500)">Package: Rosavelle Signature Edit — PKR 16,500</option>
+              <option value="Bridal Elegance Journey (PKR 45,000)">Package: Bridal Elegance Journey — PKR 45,000</option>
+            </select>
+            <span class="form-error" id="errService"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="bookingDate">Preferred Date *</label>
+            <input type="date" id="bookingDate" name="date" class="form-control" required />
+            <span class="form-error" id="errDate"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="bookingTime">Preferred Time *</label>
+            <select id="bookingTime" name="time" class="form-control" required>
+              <option value="">-- Select Time --</option>
+              <option value="11:30 AM">11:30 AM</option>
+              <option value="01:30 PM">01:30 PM</option>
+              <option value="03:30 PM">03:30 PM</option>
+              <option value="05:30 PM">05:30 PM</option>
+              <option value="07:00 PM">07:00 PM</option>
+            </select>
+            <span class="form-error" id="errTime"></span>
+          </div>
+
+          <div class="form-group form-group--full">
+            <label for="bookingNotes">Notes or Promo Code (Optional)</label>
+            <input type="text" id="bookingNotes" name="notes" class="form-control" placeholder="e.g. ROSAVELLE15 or skin sensitivity notes" />
+          </div>
+        </div>
+
+        <div style="margin-top:22px;">
+          <button type="submit" class="btn btn--primary" style="width:100%;">Confirm Appointment Request</button>
+        </div>
+
+        <div class="form-status" id="bookingStatus" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/experts.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
