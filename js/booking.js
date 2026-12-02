@@ -101,16 +101,47 @@ document.addEventListener('DOMContentLoaded', () => {
 
       if (!isValid) return;
 
-      if (statusBox) {
-        const specialistNote = expert ? ` with <strong>${expert}</strong>` : '';
-        statusBox.innerHTML = `
-          <strong>Demo Preview Confirmed:</strong> Thank you, <strong>${fullName}</strong>.
-          Your request for <strong>${service}</strong>${specialistNote} on <strong>${date}</strong> (${time}) has been validated locally.
-          <em>Note: Live database persistence will be activated in the Supabase backend integration phase.</em>
-        `;
-        statusBox.classList.add('is-visible');
+      const submitBtn = form.querySelector('button[type="submit"]');
+      const originalBtnText = submitBtn ? submitBtn.textContent : '';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending Request...';
       }
-      form.reset();
+      if (statusBox) {
+        statusBox.classList.remove('is-visible', 'is-error', 'is-success');
+        statusBox.innerHTML = '';
+      }
+
+      // Submit to Netlify Forms (URL-encoded POST including form-name & honeypot)
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(form)).toString()
+      })
+        .then((response) => {
+          if (!response.ok) throw new Error('Submission failed with status ' + response.status);
+          if (statusBox) {
+            const specialistNote = expert ? ` with <strong>${expert}</strong>` : '';
+            statusBox.innerHTML = `
+              <strong>Appointment Request Received:</strong> Thank you, <strong>${fullName}</strong>.
+              Your request for <strong>${service}</strong>${specialistNote} on <strong>${date}</strong> (${time}) has been sent to our studio concierge, who will contact you to confirm.
+            `;
+            statusBox.classList.add('is-visible');
+          }
+          form.reset();
+        })
+        .catch(() => {
+          if (statusBox) {
+            statusBox.innerHTML = '<strong>Submission Notice:</strong> We could not send your appointment request right now. Please try again in a moment or contact us via WhatsApp.';
+            statusBox.classList.add('is-visible', 'is-error');
+          }
+        })
+        .finally(() => {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalBtnText;
+          }
+        });
     });
   }
 });
